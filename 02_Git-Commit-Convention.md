@@ -27,17 +27,17 @@
 
 타입 | 이모지 | 이모지 코드 | 코드 수정 여부 | 코드 동작에 영향 | 설명
 -- | -- | -- | -- | -- | --
-Initial Commit | 🎉 | :tada: | X | X | 프로젝트 초기 설정
-feat | ✨ | :sparkles: | O | O | 기능 추가, 삭제, 변경 - 제품 코드 수정 발생
-design | 💄 | :lipstick: | O | O | CSS 등 사용자 UI 디자인 변경 - 제품 코드 수정 발생
-fix | 🐛 | :bug: | O | O | 버그 수정
-docs | 📝 | :memo: | X | X | 문서 추가, 삭제, 변경 - 코드 수정 없음
-style | 🎨 | :art: | O | X | 코드 컨벤션 수정 - 동작에 영향을 주는 변경 없음
-refactor | ♻️ | :recycle: | O | O | 파일구조 변경, 코드 리팩토리  - 제품코드 수정 발생
-test | 🧪 | :test_tube: | X | X | 테스트 코드 관련 수정 - 제품 코드 수정 ❌
-config | 🔧 | :wrench: | X | X | 의존성 모듈 등, 기타 설정
-chore | 🌱 | :seedling: | X | X | 설정 변경, 빌드 업무 수정, 잡다한 업무
-!BREAKING CHANGE | 💥 | :boom: | O | O | 커다란 api 변경의 경우
-!HOTFIX | 🚑 | :ambulance: | O | O | 급하게 치명적인 버그를 고쳐야하는 경우
+Initial Commit | 🎉 | `:tada:` | X | X | 프로젝트 초기 설정
+feat | ✨ | `:sparkles:` | O | O | 기능 추가, 삭제, 변경 - 제품 코드 수정 발생
+design | 💄 | `:lipstick:` | O | O | CSS 등 사용자 UI 디자인 변경 - 제품 코드 수정 발생
+fix | 🐛 | `:bug:` | O | O | 버그 수정
+docs | 📝 | `:memo:` | X | X | 문서 추가, 삭제, 변경 - 코드 수정 없음
+style | 🎨 | `:art:` | O | X | 코드 컨벤션 수정 - 동작에 영향을 주는 변경 없음
+refactor | ♻️ | `:recycle:` | O | O | 파일구조 변경, 코드 리팩토리  - 제품코드 수정 발생
+test | 🧪 | `:test_tube:` | X | X | 테스트 코드 관련 수정 - 제품 코드 수정 ❌
+config | 🔧 | `:wrench:` | X | X | 의존성 모듈 등, 기타 설정
+chore | 🌱 | `:seedling:` | X | X | 설정 변경, 빌드 업무 수정, 잡다한 업무
+!BREAKING CHANGE | 💥 | `:boom:` | O | O | 커다란 api 변경의 경우
+!HOTFIX | 🚑 | `:ambulance:` | O | O | 급하게 치명적인 버그를 고쳐야하는 경우
 
 
